@@ -21,7 +21,7 @@ const projects = [
         title: "E-commerce Architecture",
         description: "High-performance, scalable frontend architecture for modern online commerce platforms.",
         tech: ["HTML", "CSS", "JavaScript"],
-        year: "2024"
+        year: "2025"
     },
     {
         id: 4,

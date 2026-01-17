@@ -24,7 +24,7 @@ const Contact = () => {
                         </h2>
 
                         <div className="flex flex-col gap-8">
-                            <a href="mailto:hello@paraspawar.dev" className="text-2xl md:text-3xl border-b border-white/20 pb-2 inline-block hover:text-gray-300 hover:border-white transition-all w-max">
+                            <a href="mailto:pawarparas855@gmail.com" className="text-2xl md:text-3xl border-b border-white/20 pb-2 inline-block hover:text-gray-300 hover:border-white transition-all w-max">
                                 pawarparas855@gmail.com
                             </a>
 
