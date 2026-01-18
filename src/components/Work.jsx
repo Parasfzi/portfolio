@@ -7,7 +7,7 @@ const projects = [
         title: "Aurora AI Assistant",
         description: "Custom AI voice assistant built for real-time interaction, automation, and intelligent command execution.",
         tech: ["Python", "OpenAI API", "Whisper", "Automation"],
-        year: "2025"
+        year: "2024"
     },
     {
         id: 2,
@@ -21,14 +21,14 @@ const projects = [
         title: "E-commerce Architecture",
         description: "High-performance, scalable frontend architecture for modern online commerce platforms.",
         tech: ["HTML", "CSS", "JavaScript"],
-        year: "2025"
+        year: "2024"
     },
     {
         id: 4,
         title: "Automation Utilities",
         description: "Suite of intelligent automation tools designed to streamline developer workflows.",
         tech: ["Python", "APIs", "Scripting"],
-        year: "2024"
+        year: "2025"
     }
 ];
 
@@ -91,3 +91,4 @@ const Work = () => {
 };
 
 export default Work;
+
