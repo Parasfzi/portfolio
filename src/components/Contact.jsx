@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Mail, Github, Linkedin, Twitter } from 'lucide-react';
+import { Mail, Github, Linkedin, Instagram } from 'lucide-react';
 
 const Contact = () => {
     return (
@@ -11,7 +11,7 @@ const Contact = () => {
                     </span>
                 </div>
 
-                <div className="col-span-1 md:col-span-8">
+                <div className="col-span-1 md:grid-cols-8">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -29,11 +29,15 @@ const Contact = () => {
                             </a>
 
                             <div className="flex gap-6 pt-4">
-                                {[Github, Linkedin, Twitter].map((Icon, i) => (
-                                    <a key={i} href="https://github.com/Parasfzi" className="p-4 rounded-full border border-white/10 hover:bg-white hover:text-black transition-all">
-                                        <Icon size={24} />
-                                    </a>
-                                ))}
+                                <a href="https://github.com/Parasfzi" target="_blank" rel="noopener noreferrer" className="p-4 rounded-full border border-white/10 hover:bg-white hover:text-black transition-all">
+                                    <Github size={24} />
+                                </a>
+                                <a href="https://www.linkedin.com/in/paras-pawar-96665b262" target="_blank" rel="noopener noreferrer" className="p-4 rounded-full border border-white/10 hover:bg-white hover:text-black transition-all">
+                                    <Linkedin size={24} />
+                                </a>
+                                <a href="https://www.instagram.com/paraspawar.in" target="_blank" rel="noopener noreferrer" className="p-4 rounded-full border border-white/10 hover:bg-white hover:text-black transition-all">
+                                    <Instagram size={24} />
+                                </a>
                             </div>
                         </div>
                     </motion.div>
