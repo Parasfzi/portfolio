@@ -30,7 +30,7 @@ const Contact = () => {
 
                             <div className="flex gap-6 pt-4">
                                 {[Github, Linkedin, Twitter].map((Icon, i) => (
-                                    <a key={i} href="#" className="p-4 rounded-full border border-white/10 hover:bg-white hover:text-black transition-all">
+                                    <a key={i} href="https://github.com/Parasfzi" className="p-4 rounded-full border border-white/10 hover:bg-white hover:text-black transition-all">
                                         <Icon size={24} />
                                     </a>
                                 ))}
